@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soumara - Saveurs d'Afrique & du Moyen-Orient</title>
+
+  <!-- ✅ Bootstrap 5.3 CDN (correct, sans espaces) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- ⚠️ PAS DE CSS PERSONNALISÉ -->
+  <!-- Tout est fait avec les classes Bootstrap -->
+  <style>
+    /* Police par défaut */
+    body {
+      font-family: 'Open Sans', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+    }
+    /* Couleurs personnalisées autorisées uniquement si légères */
+    .text-terre { color: #8B4513; }
+    .bg-terre { background-color: #8B4513; }
+    .btn-terre {
+      background-color: #D2691E;
+      color: white;
+      border: none;
+    }
+    .btn-terre:hover { background-color: #C45B17; }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation transparente -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav" style="background-color: transparent; transition: 0.3s;">
+    <div class="container">
+      <a class="navbar-brand fs-3 fw-bold" href="#accueil">Soumara</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#apropos">À propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (plein écran) -->
+  <section id="accueil" class="text-center text-white d-flex align-items-center justify-content-center" style="height: 100vh; position: relative;">
+    <img src="image/imag-fs1.jpeg" alt="Restaurant Soumara - Ambiance chaleureuse" class="position-absolute w-100 h-100" style="object-fit: cover; z-index: -1;">
+    <div class="position-absolute w-100 h-100" style="background: rgba(0,0,0,0.5); z-index: -1;"></div>
+    <div class="container">
+      <h1 class="display-2 fw-bold">Soumara</h1>
+      <p class="lead fs-3 mb-5">Saveurs d’Afrique et du Moyen-Orient</p>
+      <a href="#menu" class="btn btn-terre btn-lg">Découvrir le menu</a>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+          <img src="image/imag-fs2.png" alt="Intérieur du restaurant Soumara" class="w-100 rounded shadow">
+        </div>
+        <div class="col-12 col-lg-6">
+          <h2 class="text-terre mb-4">Une histoire de saveurs</h2>
+          <p class="fs-5">
+            Depuis 2003, Soumara incarne l’art culinaire à Moundou. Fondé par une famille passionnée par les traditions culinaires africaines et libanaises, notre restaurant allie authenticité, fraîcheur et hospitalité.
+          </p>
+          <p class="fs-5">
+            Chaque plat est une création soigneusement préparée avec des ingrédients locaux et des épices sélectionnées. Notre succès nous a permis d’ouvrir une seconde adresse à Doba, tout en gardant le même engagement : vous offrir un moment de plaisir et de partage.
+          </p>
+          <a href="#menu" class="btn btn-terre mt-3">Nos spécialités</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 class="text-center text-terre mb-5">Notre Carte</h2>
+      <div class="row g-4">
+        <!-- Plat 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs8.png" class="card-img-top" alt="Kafta - Brochettes de viande hachée">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Kafta</h5>
+              <p class="card-text text-muted">Brochettes de viande hachée aux herbes fraîches, grillées à la perfection.</p>
+              <p class="fw-bold">5 600 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <!-- Plat 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs6.png" class="card-img-top" alt="Poulet mariné aux épices libanaises">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Poulet</h5>
+              <p class="card-text text-muted">Poulet tendre mariné au citron, ail et épices, grillé lentement.</p>
+              <p class="fw-bold">10 000 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <!-- Plat 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs9.png" class="card-img-top" alt="Chawarma - Viande de bœuf ou poulet">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Chawarma</h5>
+              <p class="card-text text-muted">Viande cuite à la broche, servie avec sauce blanche et légumes.</p>
+              <p class="fw-bold">7 000 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <!-- Desserts -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs4.png" class="card-img-top" alt="Baklava - Pâtisserie feuilletée">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Baklava</h5>
+              <p class="card-text text-muted">Feuilletage croustillant, noix, miel parfumé à la rose.</p>
+              <p class="fw-bold">2 500 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs5.png" class="card-img-top" alt="Mouhallabieh - Pudding au lait">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Mouhallabieh</h5>
+              <p class="card-text text-muted">Pudding onctueux parfumé à la fleur d'oranger, décoré de pistaches.</p>
+              <p class="fw-bold">4 300 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs7.png" class="card-img-top" alt="Falafel - Boulettes végétariennes">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Falafel</h5>
+              <p class="card-text text-muted">Boulettes de pois chiches frites, croustillantes et savoureuses.</p>
+              <p class="fw-bold">3 750 FCFA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Boissons -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center text-terre mb-5">Boissons Maison</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs11.jpeg" class="card-img-top" alt="Jus de Bissap rouge">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Jus de Bissap</h5>
+              <p class="card-text text-muted">Infusion naturelle d'hibiscus, légèrement sucrée.</p>
+              <p class="fw-bold">1 500 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs12.png" class="card-img-top" alt="Thé glacé à la menthe">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Thé à la Menthe</h5>
+              <p class="card-text text-muted">Thé noir glacé, rehaussé de menthe fraîche.</p>
+              <p class="fw-bold">1 000 FCFA</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <img src="image/imag-fs13.png" class="card-img-top" alt="Cocktail de fruits frais">
+            <div class="card-body">
+              <h5 class="card-title text-terre">Fruit Mix</h5>
+              <p class="card-text text-muted">Mélange de mangue, ananas, banane et citron vert.</p>
+              <p class="fw-bold">2 500 FCFA</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center text-terre mb-5">Nous contacter</h2>
+      <div class="row g-5">
+        <div class="col-12 col-lg-6">
+          <h3 class="text-terre">Informations</h3>
+          <ul class="list-unstyled fs-5">
+            <li class="mb-3"><strong>📍 Moundou :</strong> Quartier XYZ, Tchad</li>
+            <li class="mb-3"><strong>📍 Moundou :</strong> Centre-ville, Tchad</li>
+            <li class="mb-3"><strong>📞 Téléphone :</strong> <a href="tel:+23565786838" class="text-decoration-none text-dark">+235 65 78 68 38</a></li>
+            <li class="mb-3"><strong>✉️ Email :</strong> <a href="mailto:contact@soumara.com" class="text-decoration-none text-dark">contact@soumara.com</a></li>
+            <li><strong>🕒 Ouvert :</strong> Tous les jours, 10h - 22h</li>
+          </ul>
+        </div>
+        <div class="col-12 col-lg-6">
+          <form>
+            <h3 class="text-terre">Envoyez-nous un message</h3>
+            <div class="mb-3">
+              <label for="name" class="form-label">Nom</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-terre">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <h3>Soumara</h3>
+      <p>Une expérience culinaire inoubliable à Moundou et Doba.</p>
+      <ul class="list-inline">
+        <li class="list-inline-item"><a href="#accueil" class="text-white text-decoration-none">Accueil</a></li>
+        <li class="list-inline-item"><a href="#apropos" class="text-white text-decoration-none">À propos</a></li>
+        <li class="list-inline-item"><a href="#menu" class="text-white text-decoration-none">Menu</a></li>
+        <li class="list-inline-item"><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
+      </ul>
+      <p class="mt-3 mb-0">&copy; 2025 Soumara. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS (correct) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ✅ JavaScript pour le scroll fluide et la navbar -->
+  <script>
+    // Changement de style de la navbar au scroll
+    window.addEventListener('scroll', function () {
+      const nav = document.getElementById('mainNav');
+      if (window.scrollY > 50) {
+        nav.style.backgroundColor = 'white';
+        nav.querySelectorAll('.nav-link, .navbar-brand').forEach(el => el.style.color = '#8B4513');
+      } else {
+        nav.style.backgroundColor = 'transparent';
+        nav.querySelectorAll('.nav-link, .navbar-brand').forEach(el => el.style.color = 'white');
+      }
+    });
+
+    // Scroll fluide
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
